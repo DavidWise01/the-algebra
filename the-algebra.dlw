@@ -1,0 +1,12 @@
+{
+ "name": "THE ALGEBRA",
+ "slug": "the-algebra",
+ "world": "II",
+ "fold": "THE FOLD",
+ "form": "THE OCHO (8)",
+ "spine": "2 of 6 (Aristotle->Boole->Ada->Turing->...)",
+ "source": "George Boole, Laws of Thought 1854 \u2014 archive.org/details/investigationofl01bool",
+ "blurb": "World II \u00b7 THE FOLD, THE OCHO form. A runnable rendering of Booles An Investigation of the Laws of Thought (1854) from archive.org: 1=universe, 0=nothing, a class is a symbol; the engine generates every two-input truth table live and checks the index law x*x=x, x(1-x)=0, De Morgan, and the 16 functions, with a live audit + tamper. Second on the spine after the-syllogism: the syllogism becomes algebra; the empty class 0 resolves existential import.",
+ "seal": "4311fd891c58a30b1505a5e444278bb8688f3f5f2d6c9f72053ee04fd4b65600",
+ "author": "David Lee Wise (ROOT0) with AVAN"
+}
